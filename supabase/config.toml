@@ -1,0 +1,19 @@
+project_id = "ajqrfnehgrrpyeutzgqc"
+
+[functions.send-email]
+verify_jwt = false
+
+[functions.ai-chat]
+verify_jwt = false
+
+[functions.voice-to-text]
+verify_jwt = false
+
+[functions.sos-emergency]
+verify_jwt = false
+
+[functions.mood-tracker]
+verify_jwt = false
+
+[functions.resource-finder]
+verify_jwt = false

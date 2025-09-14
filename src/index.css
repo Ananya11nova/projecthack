@@ -1,0 +1,243 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* AuraMind AI - Mental Health Platform with Security & Privacy First */
+
+@layer base {
+  :root {
+    /* AuraMind Brand Colors - Blue to Purple Gradient Theme */
+    --background: 225 25% 98%;
+    --foreground: 220 15% 15%;
+    
+    /* Primary Brand - Blue to Purple */
+    --primary: 228 75% 66%; /* #667eea - Soft Blue */
+    --primary-foreground: 225 25% 98%;
+    --primary-dark: 262 37% 47%; /* #764ba2 - Deep Purple */
+    --primary-glow: 228 75% 75%;
+    
+    --secondary: 250 50% 65%; /* Purple Accent */
+    --secondary-foreground: 225 25% 98%;
+    --secondary-light: 250 40% 80%;
+    
+    --accent: 240 60% 92%; /* Light Purple */
+    --accent-foreground: 220 15% 15%;
+    
+    /* Security & Privacy Theme */
+    --security: 120 50% 45%; /* Trust Green */
+    --security-foreground: 225 25% 98%;
+    --emergency: 0 75% 55%; /* Alert Red */
+    --emergency-foreground: 225 25% 98%;
+    
+    /* Glass & UI Elements */
+    --glass: 225 25% 98% / 0.1;
+    --glass-border: 240 30% 85% / 0.2;
+    --glass-shadow: 228 35% 25% / 0.1;
+    
+    --card: 225 25% 98% / 0.95;
+    --card-foreground: 220 15% 15%;
+    --card-border: 240 20% 85% / 0.3;
+    
+    /* Interactive States */
+    --muted: 225 20% 92%;
+    --muted-foreground: 220 15% 50%;
+    
+    --popover: 225 25% 98%;
+    --popover-foreground: 220 15% 15%;
+    
+    --destructive: 0 75% 55%;
+    --destructive-foreground: 225 25% 98%;
+    
+    --border: 225 20% 88%;
+    --input: 225 20% 88%;
+    --ring: 228 75% 66%;
+    
+    /* AuraMind Signature Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(228 75% 66%), hsl(262 37% 47%)); /* Blue to Purple */
+    --gradient-glass: linear-gradient(135deg, hsl(225 25% 98% / 0.1), hsl(225 25% 98% / 0.05));
+    --gradient-security: linear-gradient(135deg, hsl(120 50% 45%), hsl(228 75% 66%)); /* Security Trust */
+    
+    /* Shadows & Effects */
+    --shadow-glass: 0 8px 32px hsl(222 25% 15% / 0.12);
+    --shadow-glow: 0 0 40px hsl(173 58% 32% / 0.3);
+    --shadow-card: 0 4px 20px hsl(222 25% 15% / 0.08);
+    
+    /* Animation & Transitions */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-glass: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+    
+    --radius: 1rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Dark Mode AuraMind - Security & Privacy Theme */
+    --background: 220 25% 8%;
+    --foreground: 225 15% 95%;
+    
+    /* Dark Brand Colors - Blue to Purple */
+    --primary: 228 75% 70%; /* Brighter Blue in Dark */
+    --primary-foreground: 220 25% 8%;
+    --primary-dark: 262 37% 55%; /* Brighter Purple */
+    --primary-glow: 228 75% 80%;
+    
+    --secondary: 250 50% 70%; /* Brighter Purple Accent */
+    --secondary-foreground: 220 25% 8%;
+    --secondary-light: 250 40% 85%;
+    
+    --accent: 240 40% 25%; /* Dark Purple */
+    --accent-foreground: 225 15% 95%;
+    
+    /* Dark Security & Privacy */
+    --security: 120 50% 55%; /* Trust Green */
+    --security-foreground: 220 25% 8%;
+    --emergency: 0 75% 65%; /* Alert Red */
+    --emergency-foreground: 220 25% 8%;
+    
+    /* Dark Glass & UI */
+    --glass: 220 25% 8% / 0.2;
+    --glass-border: 240 30% 40% / 0.3;
+    --glass-shadow: 228 35% 15% / 0.2;
+    
+    --card: 220 25% 12% / 0.95;
+    --card-foreground: 225 15% 95%;
+    --card-border: 240 20% 30% / 0.4;
+    
+    /* Dark Interactive States */
+    --muted: 220 20% 18%;
+    --muted-foreground: 225 15% 70%;
+    
+    --popover: 220 25% 12%;
+    --popover-foreground: 225 15% 95%;
+    
+    --destructive: 0 75% 65%;
+    --destructive-foreground: 220 25% 8%;
+    
+    --border: 220 20% 25%;
+    --input: 220 20% 25%;
+    --ring: 228 75% 66%;
+    
+    /* Dark AuraMind Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(228 75% 70%), hsl(262 37% 55%)); /* Dark Blue to Purple */
+    --gradient-glass: linear-gradient(135deg, hsl(220 25% 8% / 0.2), hsl(220 25% 8% / 0.1));
+    --gradient-security: linear-gradient(135deg, hsl(120 50% 55%), hsl(228 75% 70%)); /* Dark Security */
+    
+    /* Dark Shadows */
+    --shadow-glass: 0 8px 32px hsl(0 0% 0% / 0.4);
+    --shadow-glow: 0 0 40px hsl(228 75% 66% / 0.3);
+    --shadow-card: 0 4px 20px hsl(0 0% 0% / 0.3);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    transition: var(--transition-smooth);
+  }
+}
+
+@layer components {
+  /* Glass Morphism Effects */
+  .glass-card {
+    @apply backdrop-blur-lg bg-card/95 border border-card-border rounded-2xl shadow-card;
+    box-shadow: var(--shadow-glass);
+    transition: var(--transition-glass);
+  }
+  
+  .glass-card:hover {
+    @apply border-secondary/30;
+    box-shadow: var(--shadow-glow);
+    transform: translateY(-2px);
+  }
+  
+  /* AuraMind Specific Components */
+  .gradient-text {
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  
+  .wellness-glow {
+    @apply relative;
+    box-shadow: 0 0 30px hsl(var(--secondary) / 0.3);
+  }
+  
+  .wellness-glow::before {
+    content: '';
+    @apply absolute inset-0 rounded-2xl opacity-50;
+    background: var(--gradient-wellness);
+    filter: blur(20px);
+    z-index: -1;
+  }
+  
+  /* Chat & Interactive Elements */
+  .chat-bubble {
+    @apply glass-card p-4 max-w-md;
+    animation: slideInUp 0.3s ease-out;
+  }
+  
+  .emergency-pulse {
+    animation: emergencyPulse 2s infinite;
+  }
+  
+  /* Smooth Animations */
+  .animate-fade-in {
+    animation: fadeIn 0.6s ease-out;
+  }
+  
+  .animate-slide-up {
+    animation: slideInUp 0.5s ease-out;
+  }
+  
+  .animate-scale-in {
+    animation: scaleIn 0.4s ease-out;
+  }
+}
+
+@layer utilities {
+  /* Custom Keyframes */
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  @keyframes slideInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  @keyframes scaleIn {
+    from { opacity: 0; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1); }
+  }
+  
+  @keyframes emergencyPulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.8; transform: scale(1.05); }
+  }
+  
+  /* Responsive Utilities */
+  .container-responsive {
+    @apply container mx-auto px-4 sm:px-6 lg:px-8;
+  }
+}
